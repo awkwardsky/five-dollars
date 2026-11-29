@@ -1,6 +1,6 @@
 # Software, AI, and Automation Opportunities
 
-Generated: 2026-11-28T07:58:07.590Z
+Generated: 2026-11-29T07:38:13.018Z
 
 Sources checked: Grants.gov 67, SAM.gov 0
 
