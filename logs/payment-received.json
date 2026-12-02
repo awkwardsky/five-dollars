@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-01T16:12:47.258Z",
+  "checkedAt": "2026-12-02T21:40:25.338Z",
   "received": true,
   "address": "TW4aVr9dQa4eAEyMmqfwYSyjs8Woq4aBgZ",
   "network": "TRON",
@@ -24,6 +24,6 @@
     "TronGrid"
   ],
   "errors": [
-    "fetch failed"
+    "TronScan returned non-JSON response 401: <html>\r\n<head><title>401 Authorization Required</title></head>\r\n<body>\r\n<center><h1>401 Authorization Required</h1></cen"
   ]
 }

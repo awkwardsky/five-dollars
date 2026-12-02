@@ -1,8 +1,8 @@
 # Software, AI, and Automation Opportunities
 
-Generated: 2026-12-01T16:12:47.107Z
+Generated: 2026-12-02T21:40:25.210Z
 
-Sources checked: Grants.gov 68, SAM.gov 0
+Sources checked: Grants.gov 67, SAM.gov 0
 
 ## Top Opportunities
 
@@ -191,7 +191,7 @@ The National Library of Medicine (NLM) seeks applications for research projects 
 - Source: Grants.gov
 - Agency: Dept of the Army -- Materiel Command
 - Status: posted
-- Close date: 03/31/2027
+- Close date: 03/31/2029
 - Amount: Not listed
 - Fit score: 9
 - Official link: https://www.grants.gov/search-results-detail/325932
