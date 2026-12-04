@@ -24,8 +24,8 @@ Automated project for publishing a searchable daily shortlist of U.S. government
 - Network: TRON / TRC20
 - Receive address: `TW4aVr9dQa4eAEyMmqfwYSyjs8Woq4aBgZ`
 - Matching transfers: 4
-- Last checked: 2026-12-02T21:40:25.338Z
-- Latest run: 2026-12-02T21:40:25.214Z
+- Last checked: 2026-12-04T01:10:30.700Z
+- Latest run: 2026-12-04T01:10:30.554Z
 
 ### Current Top Opportunities
 
