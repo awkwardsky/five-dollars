@@ -1,13 +1,13 @@
 {
-  "startedAt": "2026-12-04T01:10:23.457Z",
-  "finishedAt": "2026-12-04T01:10:30.554Z",
+  "startedAt": "2026-12-05T07:57:35.820Z",
+  "finishedAt": "2026-12-05T07:57:42.841Z",
   "niche": "software-ai-automation",
   "fetched": {
-    "grants": 67,
+    "grants": 66,
     "sam": 0,
-    "total": 67
+    "total": 66
   },
-  "matched": 66,
+  "matched": 65,
   "savedDigest": "/home/runner/work/five-dollars/five-dollars/digests/latest.md",
   "savedDatabase": "/home/runner/work/five-dollars/five-dollars/data/opportunities.sqlite",
   "notes": [
