@@ -496,6 +496,21 @@
   },
   {
     "source": "Grants.gov",
+    "sourceId": "361526",
+    "title": "The Genesis Mission: Transforming Science and Energy with AI",
+    "agency": "Office of Science",
+    "opportunityNumber": "DE-FOA-0003612",
+    "status": "posted",
+    "openDate": "03/17/2026",
+    "closeDate": "09/30/2027",
+    "amount": "$500,000 - $16,000,000",
+    "score": 9,
+    "summary": "The DOE Office of Science (SC), Office of Critical Minerals and Energy Innovation (CMEI), Office of Environmental Management (EM), Office of Nuclear Energy (NE), Office of Electricity (OE), and Hydrocarbons and Geothermal Office (HGEO) hereby announce interest in receiving applications from interdisciplinary teams addressing the Genesis Mission National Science and Technology Challenges to accelerate scientific discovery and research and development (R&D) workflows using novel artificial intelligence (AI) models and frameworks. By achieving AI advantage, these teams will advance the DOE's mission and ensure America’s security and prosperity by addressing energy, environmental, and nuclear challenges through science and technology. Teams are encouraged to leverage the extensive scientific and data resources of the DOE/National Nuclear Security Administration (NNSA), the National Laboratories, U.S. industry, and academia. The resulting AI models and workflows, if successful, may be integrated into the American Science Cloud. DOE is soliciting new FY26 Phase I small team and Phase II large team applications in the following topic areas: advanced manufacturing, biotechnology, critical materials, nuclear fission, nuclear fusion, quantum information science, semiconductors and microelectronics, discovery science, and energy (see specific focus areas in Section III Program Descriptions). In addition, this RFA will remain available to allow the recipients of FY26 Phase I awards to apply for larger team Phase II awards. In a few weeks, DOE plans to amend the RFA to clarify the LOI and application guidelines for FY26 Phase II awards. In FY27, DOE plans to amend the RFA or to issue an alternative funding opportunity to update the topic and focus areas to allow a second competition of Phase I small team applications and Phase II large team applications.",
+    "officialUrl": "https://www.grants.gov/search-results-detail/361526",
+    "slug": "grants-gov-361526-the-genesis-mission-transforming-science-and-energy-with-ai"
+  },
+  {
+    "source": "Grants.gov",
     "sourceId": "359123",
     "title": "Community Engagement Evaluation and Data Coordination (CEED) Hub to Advance Data and Practice Transformation for Optimizing Oral Health for All (U01, Clinical Trial Not Allowed)",
     "agency": "National Institutes of Health",
@@ -553,21 +568,6 @@
     "summary": "The USGS is offering a funding opportunity to a CESU partner for research in improving accuracy assessment and area estimation for use in annual remote-sensing based land-cover monitoring. The Earth Resources Observation and Science (EROS) Center is a remotely sensed data management, systems development, and science center for the U.S. Geological Survey's (USGS) National Land Imaging Program. The USGS EROS has long been at the forefront of land cover research at local to global geographies. The USGS is modernizing its land cover monitoring capabilities and is enabling artificial intelligence, machine learning, and modeling for the detection of land change and the characterization of land cover at any time in the Landsat satellite record. The USGS is offering a funding opportunity to a CESU partner for research centered on improvements in land cover research by focusing on investigating and implementing state-of-the-art sampling and statistical strategies for accuracy assessment and area estimation, and the impacts of reference data uncertainties. This will be critical for characterizing the validity of USGS land cover change products such as the Annual National Land Cover Database (NLCD) which is used by other federal agencies, agencies of State, tribal, and local governments, institutes of higher education, and the private sector.",
     "officialUrl": "https://www.grants.gov/search-results-detail/364192",
     "slug": "grants-gov-364192-cooperative-agreement-for-affiliated-partner-with-the-great-lakes-nort"
-  },
-  {
-    "source": "Grants.gov",
-    "sourceId": "361526",
-    "title": "The Genesis Mission: Transforming Science and Energy with AI",
-    "agency": "Office of Science",
-    "opportunityNumber": "DE-FOA-0003612",
-    "status": "posted",
-    "openDate": "03/17/2026",
-    "closeDate": "12/17/2026",
-    "amount": "$500,000 - $16,000,000",
-    "score": 9,
-    "summary": "The DOE Office of Science (SC), Office of Critical Minerals and Energy Innovation (CMEI), Office of Environmental Management (EM), Office of Nuclear Energy (NE), Office of Electricity (OE), and Hydrocarbons and Geothermal Office (HGEO) hereby announce interest in receiving applications from interdisciplinary teams addressing the Genesis Mission National Science and Technology Challenges to accelerate scientific discovery and research and development (R&D) workflows using novel artificial intelligence (AI) models and frameworks. By achieving AI advantage, these teams will advance the DOE's mission and ensure America’s security and prosperity by addressing energy, environmental, and nuclear challenges through science and technology. Teams are encouraged to leverage the extensive scientific and data resources of the DOE/National Nuclear Security Administration (NNSA), the National Laboratories, U.S. industry, and academia. The resulting AI models and workflows, if successful, may be integrated into the American Science Cloud. DOE is soliciting new FY26 Phase I small team and Phase II large team applications in the following topic areas: advanced manufacturing, biotechnology, critical materials, nuclear fission, nuclear fusion, quantum information science, semiconductors and microelectronics, discovery science, and energy (see specific focus areas in Section III Program Descriptions). In addition, this RFA will remain available to allow the recipients of FY26 Phase I awards to apply for larger team Phase II awards. In a few weeks, DOE plans to amend the RFA to clarify the LOI and application guidelines for FY26 Phase II awards. In FY27, DOE plans to amend the RFA or to issue an alternative funding opportunity to update the topic and focus areas to allow a second competition of Phase I small team applications and Phase II large team applications.",
-    "officialUrl": "https://www.grants.gov/search-results-detail/361526",
-    "slug": "grants-gov-361526-the-genesis-mission-transforming-science-and-energy-with-ai"
   },
   {
     "source": "Grants.gov",
