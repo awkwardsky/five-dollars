@@ -20,7 +20,7 @@ Homepage use: start with the priority picks. Each pick explains fit, deadline, t
 - Receive address: TW4aVr9dQa4eAEyMmqfwYSyjs8Woq4aBgZ
 - Support target: 5 USDT
 - Current status: received
-- Last checked: 2026-12-17T06:01:23.549Z
+- Last checked: 2026-12-18T05:32:27.130Z
 
 ## Topics
 
@@ -43,8 +43,8 @@ Homepage use: start with the priority picks. Each pick explains fit, deadline, t
 8. The 2027 YSEALI Regional Workshop: Securing Supply Chains - U.S. Mission to Indonesia - deadline 08/31/2026
 9. Advancing Investigative Journalism in Ukraine through U.S. AI Innovation - U.S. Mission to Ukraine - deadline 09/01/2026
 10. DoW Prostate Cancer, Data Science Award - Defense Health Agency Contracting Activity - DHACA - deadline 09/02/2026
-11. Division of Materials Research: Condensed Matter and Materials Theory (CMMT) - U.S. National Science Foundation - deadline Proposals accepted anytime
-12. Energy, Power, Control, and Networks - U.S. National Science Foundation - deadline Proposals accepted anytime
+11. Fire Science Innovations through Research and Education (FIRE) - U.S. National Science Foundation - deadline Funding Opportunity is Archived, Proposals are not accepted
+12. Division of Materials Research: Condensed Matter and Materials Theory (CMMT) - U.S. National Science Foundation - deadline Proposals accepted anytime
 
 ## Operating rules
 
