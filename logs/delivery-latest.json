@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-23T06:10:57.787Z",
+  "checkedAt": "2026-12-24T06:17:44.263Z",
   "delivered": false,
   "skipped": true,
   "reason": "RESEND_API_KEY is not set.",
